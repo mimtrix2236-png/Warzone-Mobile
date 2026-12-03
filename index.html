@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#101820">
+  <title>Warzone Mobile</title>
+</head>
+<body>
+  <div id="game">
+    <div id="topbar"><strong>WARZONE <span>MOBILE</span></strong><div id="status">ENTRENAMIENTO · 1 JUGADOR</div></div>
+    <div id="crosshair">+</div>
+    <div id="hud">
+      <div class="stat"><small>VIDA</small><b id="health">100</b></div>
+      <div class="stat"><small>ARMA</small><b id="weapon">PISTOLA</b></div>
+      <div class="stat ammo"><b id="ammo">12 / 48</b><small>MUNICIÓN</small></div>
+    </div>
+    <div id="message">Toca INICIAR para entrar al campo de entrenamiento</div>
+    <button id="start">INICIAR PARTIDA</button>
+    <div id="mobile">
+      <div id="stick"><div id="stick-knob"></div></div>
+      <div id="lookHint">DESLIZA PARA MIRAR</div>
+      <div id="actions">
+        <button data-action="jump">SALTO</button><button data-action="crouch">AGACHAR</button>
+        <button data-action="reload">RECARGAR</button><button data-action="weapon">CAMBIAR</button>
+        <button data-action="aim">MIRA</button><button data-action="fire" class="fire">DISPARAR</button>
+      </div>
+    </div>
+    <div id="desktopHelp">WASD mover · Ratón mirar · Clic disparar · Shift correr · Ctrl agacharse · Espacio saltar · R recargar · 1/2/3 armas</div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
