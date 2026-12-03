@@ -1,0 +1,6 @@
+{
+  "appId": "com.mimtrix.warzonemobile",
+  "appName": "Warzone Mobile",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
