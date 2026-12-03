@@ -33,7 +33,9 @@ Este archivo es la bitácora de continuidad del proyecto. Actualizarlo en cada s
 - Workflow de Android creado.
 - Dos ejecuciones iniciales de GitHub Actions fallaron durante la preparación de Node.js porque el workflow intentaba activar caché npm sin un archivo lock presente.
 - Se quitó la caché automática de npm para corregir ese bloqueo.
-- APK: todavía no validado ni entregado.
+- Compilación Android completada correctamente en la ejecución #3 de GitHub Actions (run ID 47169297961).
+- Se generó y publicó el artefacto `Warzone-Mobile-debug-apk` (APK de depuración, aproximadamente 3.52 MB; artefacto disponible durante 30 días desde el 2026-12-03).
+- Esta compilación confirma que el proyecto web compila, Capacitor genera/sincroniza Android y Gradle produce el APK. Falta instalarlo y probarlo físicamente en el teléfono.
 
 ## Próximos pasos
 1. Confirmar que la compilación web termina correctamente.
